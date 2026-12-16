@@ -293,6 +293,7 @@ Official integrations are maintained by companies building production ready MCP 
 ## Community Servers
 
 A growing set of community-developed and maintained servers demonstrates various applications of MCP across different domains.
+- **[AIPriceChart](https://github.com/usoftglobal/skillflare-open-ecosystem/tree/main/mcp-servers/packages/aipricechart-mcp)** - Open-source MIT MCP server for comparing live LLM API token rates across Direct APIs, cloud hyperscalers, and aggregators, AI media rates, and coding plan vs. API break-even (`npx -y aipricechart-mcp`).
 
 - **[AllInOneMCP](https://github.com/particlefuture/MCPDiscovery) - MCP of MCPs. A central hub for MCP servers. Helps you discover available MCP servers and learn how to install and use them. REMOTE! Use the url [https://mcp.pfvc.io/mcp/](https://mcp.pfvc.io/mcp/) to add the server. **Remember the final backslash\*\*.
 - **[Airtable](https://github.com/domdomegg/airtable-mcp-server)** - Read and write access to Airtable databases.

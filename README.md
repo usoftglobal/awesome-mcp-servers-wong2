@@ -552,6 +552,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- [AIPriceChart MCP Server](https://github.com/usoftglobal/skillflare-open-ecosystem/tree/main/mcp-servers/packages/aipricechart-mcp) - Open-source MIT MCP server comparing live LLM API token rates, AI video/image/audio pricing, and coding plan break-even math.
 
 ## Clients
 
